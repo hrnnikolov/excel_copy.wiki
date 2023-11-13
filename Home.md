@@ -1,2 +1,2 @@
 Welcome to the Vinkoexcel wiki!
-![Preview](https://ibb.co/TkFvf2h)
+![Preview](https://github.com/hrnnikolov/excel_copy/blob/main/Vinkoexcel.PNG)
